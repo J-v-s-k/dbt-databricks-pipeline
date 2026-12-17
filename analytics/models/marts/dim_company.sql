@@ -1,7 +1,7 @@
 WITH job_postings AS (
     SELECT * FROM {{ ref('fct_job_postings') }}
 )
-
+ 
 SELECT
     company_name,
     COUNT(*) AS total_job_postings,
