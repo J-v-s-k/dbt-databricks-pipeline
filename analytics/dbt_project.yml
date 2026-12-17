@@ -19,4 +19,8 @@ models:
       +schema: intermediate
     marts:
       +materialized: table
-      +schema: intermediate
+      +schema: marts
+
+seeds:
+  analytics:
+    +schema: seeds
